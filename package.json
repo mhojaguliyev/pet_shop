@@ -8,9 +8,9 @@
     },
     "devDependencies": {
         "laravel-vite-plugin": "^3.2.1",
-        "vite": "^8.3.8"
+        "vite": "^8.4.0"
     },
     "dependencies": {
-        "swagger-ui": "^5.35.1"
+        "swagger-ui": "^5.36.0"
     }
 }
