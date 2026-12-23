@@ -1,8 +1,8 @@
 DC   = docker compose
 # No TTY in CI (GitHub Actions sets CI=true)
 NO_TTY = $(if $(CI),-T)
-APP  = $(DC) exec $(NO_TTY) main
-DB   = $(DC) exec $(NO_TTY) database
+APP  = $(DC) exec $(NO_TTY) app
+DB   = $(DC) exec $(NO_TTY) db
 
 # `make art migrate:status` / `make composer "update -W"` pass everything after the first word
 # to artisan / composer; the catch-all rule keeps make from treating those words as targets
